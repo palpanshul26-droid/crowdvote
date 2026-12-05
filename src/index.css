@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --mist-white: #f8fafc;
+  --soft-lavender: #eef2ff;
+  --pale-sky: #e0f2fe;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  background-image:
+    radial-gradient(at 8% 12%, #eef2ff 0px, transparent 52%),
+    radial-gradient(at 92% 10%, #e0f2fe 0px, transparent 50%),
+    radial-gradient(at 78% 88%, #eef2ff 0px, transparent 55%),
+    radial-gradient(at 15% 85%, #e0f2fe 0px, transparent 50%),
+    linear-gradient(135deg, #f8fafc 0%, #eef2ff 48%, #e0f2fe 100%);
+  background-attachment: fixed;
+  font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+}
+
+@layer components {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow:
+      0 14px 40px -12px rgba(79, 70, 229, 0.12),
+      0 4px 16px -4px rgba(15, 23, 42, 0.05);
+    border-radius: 20px;
+  }
+
+  .glass-card-lg {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    box-shadow:
+      0 22px 55px -15px rgba(79, 70, 229, 0.16),
+      0 8px 24px -6px rgba(15, 23, 42, 0.06);
+    border-radius: 24px;
+  }
+
+  .glass-pill {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+  }
+}
+
+/* Custom caption preview micro-animations */
+@keyframes popBounce {
+  0% {
+    transform: scale(0.84);
+  }
+  65% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes slideUpFade {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cyberFlash {
+  0%, 100% {
+    text-shadow: -2px 0 #ec4899, 2px 0 #22d3ee;
+  }
+  50% {
+    text-shadow: 2px 0 #ec4899, -2px 0 #22d3ee;
+  }
+}
+
+@keyframes elasticTilt {
+  0% {
+    transform: rotate(-3deg) scale(0.92);
+  }
+  60% {
+    transform: rotate(2deg) scale(1.06);
+  }
+  100% {
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+.anim-pop-bounce {
+  animation: popBounce 0.9s ease-in-out infinite alternate;
+}
+
+.anim-slide-up {
+  animation: slideUpFade 1.1s ease-out infinite alternate;
+}
+
+.anim-cyber {
+  animation: cyberFlash 0.8s steps(2, end) infinite;
+}
+
+.anim-elastic {
+  animation: elasticTilt 1.1s ease-in-out infinite alternate;
+}
