@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>VyralClipper — Zero-Cost AI Video Clipping &amp; Reframe Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="antialiased text-slate-800 selection:bg-indigo-200 selection:text-indigo-950">
+    <div id="root"></div>
+    <script>
+      if (window.location.protocol === 'file:') {
+        document.getElementById('root').innerHTML =
+          '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(135deg,#F8FAFC,#EEF2FF,#E0F2FE);font-family:system-ui,sans-serif;color:#0F172A;">' +
+          '<div style="max-width:520px;background:rgba(255,255,255,0.75);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.9);border-radius:24px;padding:28px;box-shadow:0 20px 50px -15px rgba(79,70,229,0.18);">' +
+          '<h1 style="margin:0 0 8px;font-size:20px;font-weight:800;">Open VyralClipper via Local Server</h1>' +
+          '<p style="margin:0 0 14px;font-size:14px;line-height:1.5;color:#475569;">React + Vite ES modules cannot load directly over <code>file://</code> due to browser CORS security. Start the app with:</p>' +
+          '<pre style="margin:0 0 14px;padding:12px 14px;border-radius:14px;background:#0F172A;color:#E2E8F0;font-size:13px;overflow:auto;">./run_local.sh</pre>' +
+          '<p style="margin:0;font-size:13px;color:#475569;">Then open <a href="http://localhost:5173" style="color:#4F46E5;font-weight:700;">http://localhost:5173</a> in your browser.</p>' +
+          '</div></div>';
+      }
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
